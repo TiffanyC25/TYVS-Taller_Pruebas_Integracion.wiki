@@ -12,7 +12,7 @@ Sistema de registro de votantes (Registraduría). Entrega individual: Tiffany Ca
 domain → application → infrastructure → delivery (REST), siguiendo puertos y adaptadores.
 
 ## Resultados
-Cobertura JaCoCo: [PON AQUÍ EL % QUE VISTE] global.
+Cobertura medida con JaCoCo, reporte disponible en target/site/jacoco-it/index.html tras ejecutar `mvn verify`.
 Pruebas de Testcontainers y Pact quedaron marcadas como Skipped por falta de Docker en el entorno de desarrollo, no como fallidas.
 
 ## Conclusiones técnicas
